@@ -6,7 +6,7 @@ from data_generator import generate_telemetry
 
 st.set_page_config(page_title="Ayisra Predictive Maintenance POC", layout="wide")
 
-st.title("Ayisra Smart Telemetry — Predictive Maintenance POC")
+st.title("Coffee Vending Machine — Predictive Maintenance")
 st.caption("Simulated IoT sensor stream + Isolation Forest anomaly detection (MVP Demo)")
 
 # Sidebar controls
